@@ -4,7 +4,8 @@
 ![YOLO11](https://img.shields.io/badge/Model-YOLO11n--seg-0f766e)
 ![ONNX](https://img.shields.io/badge/Laptop-ONNX%20Runtime-5c2d91)
 ![LiteRT](https://img.shields.io/badge/Mobile-INT8%20TFLite%20(3.3%20MB)-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
+![License](https://img.shields.io/badge/Code%20License-MIT-green)
+![Model License](https://img.shields.io/badge/Model%20License-AGPL--3.0-red)
 
 Real-time **wound segmentation & tissue proxy analysis** packaged with pre-trained **ONNX (laptop)** and **INT8 LiteRT/TFLite (3.3 MB mobile)** models. Clone, install dependencies, and run immediately — no setup or training required.
 
@@ -102,6 +103,8 @@ wound-seg-edge/
 
 This project is provided for **research, educational, and prototyping purposes only**. It is **not** a certified medical device and must not be used for clinical diagnosis or treatment decisions. Tissue composition percentages are heuristic color estimates rather than clinical measurements.
 
-## License
+## License & Attribution
 
-Released under the [MIT License](LICENSE).
+- **Application Code** (`app.py`, `predict.py`, `tissue_analysis.py`): Released under the [MIT License](LICENSE).
+- **Pre-Trained Model Weights (`models/`) & Ultralytics Dependency:** Built with [Ultralytics YOLO11](https://github.com/ultralytics/ultralytics) and licensed under **AGPL-3.0** (commercial/closed-source use requires an Ultralytics Enterprise License).
+- **Training Dataset Attribution:** Fine-tuned on [`leoscode/wound-segmentation-images`](https://www.kaggle.com/datasets/leoscode/wound-segmentation-images), which compiles samples from **Medetec**, **FUSeg** (Foot Ulcer Segmentation Challenge), and **WSNet**.
